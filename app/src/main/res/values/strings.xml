@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FaceLock</string>
+    <string name="accessibility_service_label">FaceLock Auth Detector</string>
+    <string name="accessibility_service_description">Detects when an authentication dialog appears on screen so FaceLock can display your customized Touch ID and Face ID animations. No passwords, touches, or personal content are ever read or stored.</string>
+    <string name="overlay_notification_channel_name">FaceLock Floating Overlay</string>
+    <string name="overlay_notification_title">FaceLock Overlay Active</string>
+    <string name="overlay_notification_body">Ready below your camera cutout and Touch ID zone.</string>
+</resources>
